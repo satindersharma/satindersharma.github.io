@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f2ede4;
+  --canvas-deep: #e5ddd0;
+  --surface: rgba(255, 249, 239, 0.72);
+  --surface-strong: #fffaf2;
+  --ink: #1f1712;
+  --muted: #64554a;
+  --line: rgba(66, 44, 30, 0.12);
+  --line-strong: rgba(66, 44, 30, 0.22);
+  --accent: #c76d34;
+  --accent-deep: #8f3d1d;
+  --accent-soft: rgba(199, 109, 52, 0.12);
+  --shadow: 0 24px 80px rgba(53, 33, 20, 0.12);
+  --shadow-soft: 0 18px 36px rgba(53, 33, 20, 0.09);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.is-hidden {
+  transform: translateY(calc(-100% - 1rem));
+  opacity: 0;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 700ms ease,
+    transform 700ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes role-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
