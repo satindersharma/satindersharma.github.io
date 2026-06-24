@@ -15,7 +15,7 @@ const cardClass =
 const eyebrowClass =
   "mb-4 text-[0.8rem] font-bold uppercase tracking-[0.16em] text-[var(--accent-deep)]";
 const headingClass =
-  "m-0 font-[Georgia,'Times_New_Roman',serif] text-[clamp(1.7rem,3vw,2.4rem)] leading-[1.02] tracking-[-0.05em]";
+  "m-0 font-[Georgia,'Times_New_Roman',serif] text-[clamp(1.7rem,1vw,2.4rem)] leading-[1.02] tracking-[-0.05em]";
 const copyClass = "leading-7 text-[var(--muted)]";
 
 export default function ContactPage() {
