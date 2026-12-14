@@ -1,10 +1,10 @@
-import { ExperienceCard } from "@/components/experience-card";
-import { PageIntro } from "@/components/page-intro";
+import { ExperienceCard } from "@/components/me/experience-card";
+import { PageIntro } from "@/components/me/page-intro";
 import { experiences } from "@/lib/portfolio";
 
 export default function ExperiencePage() {
   return (
-    <div className="grid gap-8">
+    <div className="grid gap-8 mx-auto w-[calc(100%_-_1.5rem)] ">
       <PageIntro
         eyebrow="Experience"
         title="A track record across enterprise systems, startups, and internal tools."

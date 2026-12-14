@@ -1,5 +1,5 @@
-import { PageIntro } from "@/components/page-intro";
-import { SkillColumns } from "@/components/skill-columns";
+import { PageIntro } from "@/components/me/page-intro";
+import { SkillColumns } from "@/components/me/skill-columns";
 import {
   certifications,
   education,
@@ -8,7 +8,7 @@ import {
   strengths,
 } from "@/lib/portfolio";
 
-const shellClass = "grid gap-8";
+const shellClass = "grid gap-8 mx-auto w-[calc(100%_-_1.5rem)]";
 const cardClass =
   "rounded-[1.7rem] border border-[var(--line)] bg-[var(--surface)] p-[1.35rem] shadow-[var(--shadow)] backdrop-blur-[18px]";
 const eyebrowClass =

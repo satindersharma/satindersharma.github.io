@@ -1,0 +1,32 @@
+{
+  "key": "slug",
+  "data": [
+    {
+      "slug": "satinder",
+      "name": "Satinder",
+      "image": "images/default-instructor-image.png",
+      "description": "Instructor for foundational and advanced training.",
+      "html_text": "<p>Instructor profile for Satinder.</p>",
+      "show_order": 0,
+      "is_active": true
+    },
+    {
+      "slug": "jb",
+      "name": "JB",
+      "image": "images/default-instructor-image.png",
+      "description": "Instructor focused on practical learning and projects.",
+      "html_text": "<p>Instructor profile for JB.</p>",
+      "show_order": 1,
+      "is_active": true
+    },
+    {
+      "slug": "sandeep",
+      "name": "Sandeep",
+      "image": "images/default-instructor-image.png",
+      "description": "Instructor for coding languages and web development.",
+      "html_text": "<p>Instructor profile for Sandeep.</p>",
+      "show_order": 2,
+      "is_active": true
+    }
+  ]
+}

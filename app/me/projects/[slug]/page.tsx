@@ -36,7 +36,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
   }
 
   return (
-    <div className="grid gap-8">
+    <div className="grid gap-8 mx-auto w-[calc(100%_-_1.5rem)]">
       <section
         className="reveal is-visible rounded-[1.7rem] border border-[var(--line)] bg-[var(--surface)] p-[clamp(1.5rem,4vw,2.6rem)] shadow-[var(--shadow)] backdrop-blur-[18px]"
         data-reveal
@@ -121,7 +121,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         </div>
         <Link
           className="inline-flex min-h-[3.35rem] items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--accent)_0%,var(--accent-deep)_100%)] px-5 text-[var(--surface-strong)] shadow-[0_18px_40px_rgba(143,61,29,0.26)] transition duration-[180ms] ease-out hover:-translate-y-0.5 focus-visible:-translate-y-0.5"
-          href="/projects"
+          href="/me/projects"
         >
           Back to projects
         </Link>

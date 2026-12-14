@@ -1,0 +1,31 @@
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Optional CSS-only "autoplay" (best effort; not perfect without JS).
+    Comment out autoPlay usage if you want strict manual control. */
+.carousel-autoplay {
+  animation: carousel-slide 18s infinite;
+}
+
+@keyframes carousel-slide {
+  0% {
+    transform: translateX(0%);
+  }
+  25% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(-200%);
+  }
+  75% {
+    transform: translateX(-300%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}

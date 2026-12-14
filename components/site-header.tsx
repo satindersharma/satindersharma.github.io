@@ -5,18 +5,54 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-const navItems = [
+// const navItemsDefault = [
+//   { href: "/", label: "Home" },
+//   // { href: "/courses", label: "Courses" },
+//   // { href: "/batches", label: "Batches" },
+//   // { href: "/projects", label: "Projects" },
+//   // { href: "/me", label: "Me" },
+// ];
+
+const navItemsDefault = [
   { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/experience", label: "Experience" },
-  { href: "/projects", label: "Projects" },
-  { href: "/contact", label: "Contact" },
+  { href: "/me/experience", label: "Experience" },
+  { href: "/me/projects", label: "Projects" },
+  { href: "/me/contact", label: "Contact" },
 ];
 
+const navItemsPysharma = [
+  // { href: "/pysharma", label: "Home" },
+  { href: "/pysharma/courses", label: "Courses" },
+  { href: "/pysharma/batches", label: "Batches" },
+  { href: "/pysharma/instructors", label: "Instructors" },
+];
+
+// const headerLabelDefault = {
+//   title:'PYSHARMA',
+//   subtitle:'Computer Center'
+// }
+const headerLabelDefault = {
+ title:'Satinder Sharma',
+  subtitle:'Full Stack Developer'
+}
+const headerLabelPysharma = {
+  title:'PYSHARMA',
+  subtitle:'Computer Center'
+}
 export function SiteHeader() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [isHidden, setIsHidden] = useState(false);
+
+
+   const homePath =
+    pathname.startsWith("/pysharma") ? "/pysharma" : "/";
+
+   const navItems =
+    pathname.startsWith("/pysharma") ? navItemsPysharma : navItemsDefault;
+
+   const headerLabel =
+    pathname.startsWith("/pysharma") ?  headerLabelPysharma: headerLabelDefault;
 
   useEffect(() => {
     let lastScrollY = window.scrollY;
@@ -53,19 +89,19 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`sticky top-0 z-40 pt-4 transition-[transform,opacity] duration-[240ms] ease-out ${
+      className={`sticky top-0 z-40  transition-[transform,opacity] duration-[240ms] ease-out ${
         isHidden ? "is-hidden" : ""
       }`}
     >
-      <div className="mx-auto flex w-[min(1180px,calc(100%_-_1.5rem))] items-center justify-between gap-4 rounded-[1.6rem] border border-[var(--line)] bg-[rgba(255,249,239,0.78)] px-4 py-[0.9rem] shadow-[var(--shadow-soft)] backdrop-blur-[20px] max-md:w-[min(100%_-_1rem,1180px)] max-md:flex-wrap max-md:items-start">
+      <div className="mx-auto flex  items-center justify-between gap-4  border border-[var(--line)] bg-[rgba(255,249,239,0.78)] px-4 py-[0.9rem] shadow-[var(--shadow-soft)] backdrop-blur-[20px] max-md:w-[min(100%_-_1rem,1180px)] max-md:flex-wrap max-md:items-start">
         <Link
           className="inline-flex items-center gap-3"
-          href="/"
+          href={homePath}
           onClick={() => setIsOpen(false)}
         >
           <Image
             src="/logo.png"
-            alt="Satinder Sharma logo"
+            alt="Pysharma logo"
             width={40}
             height={40}
             priority
@@ -74,10 +110,10 @@ export function SiteHeader() {
           />
           <div>
             <strong className="block font-[Georgia,'Times_New_Roman',serif] text-[1.08rem] tracking-[-0.03em]">
-              Satinder Sharma
+              {headerLabel.title} 
             </strong>
             <span className="block text-[0.84rem] text-[var(--muted)]">
-              Full Stack Developer
+              {headerLabel.subtitle}
             </span>
           </div>
         </Link>

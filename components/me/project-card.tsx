@@ -42,7 +42,7 @@ export function ProjectCard({
       </div>
       <Link
         className="inline-flex w-fit pt-1 text-[0.84rem] font-bold tracking-[0.04em] text-[var(--accent-deep)] hover:underline focus-visible:underline"
-        href={`/projects/${slug}`}
+        href={`/me/projects/${slug}`}
       >
         View case study
       </Link>

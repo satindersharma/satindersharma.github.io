@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ProjectCard } from "@/components/project-card";
-import { RotatingRole } from "@/components/rotating-role";
+import { ProjectCard } from "@/components/me/project-card";
+import { RotatingRole } from "@/components/me/rotating-role";
 import {
   projects,
   roles,
@@ -26,7 +26,7 @@ const secondaryButtonClass =
 
 export default function HomePage() {
   return (
-    <div className={`${shellClass} pt-5`}>
+    <div className={`${shellClass} mx-auto pt-5 w-[calc(100%_-_1.5rem)] `}>
       <section
         className={`${cardClass} grid gap-5 rounded-[2rem] p-5 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)]`}
       >
@@ -36,7 +36,7 @@ export default function HomePage() {
         >
           <p className={eyebrowClass}>Portfolio 2026</p>
           <h1
-            className={`${headingClass} max-w-[11ch] text-[clamp(3.3rem,8vw,6.9rem)] leading-[0.95] max-md:text-[clamp(2.8rem,14vw,4.8rem)]`}
+            className={`${headingClass}`}
           >
             Designing and shipping polished digital products across frontend,
             backend, and workflow automation.
@@ -49,10 +49,10 @@ export default function HomePage() {
             <RotatingRole roles={roles} />
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link className={primaryButtonClass} href="/projects">
+            <Link className={primaryButtonClass} href="/me/projects">
               Explore projects
             </Link>
-            <Link className={secondaryButtonClass} href="/contact">
+            <Link className={secondaryButtonClass} href="/me/contact">
               Contact me
             </Link>
           </div>
@@ -144,7 +144,7 @@ export default function HomePage() {
             Need someone who can work across UI, APIs, and product flows?
           </h2>
         </div>
-        <Link className={primaryButtonClass} href="/experience">
+        <Link className={primaryButtonClass} href="/me/experience">
           Review experience
         </Link>
       </section>

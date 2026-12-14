@@ -1,0 +1,139 @@
+{
+  "key": "batch_key",
+  "data": [
+    {
+      "batch_key": "computer-basic|morning|satinder",
+      "name": "Computer Basic - Morning",
+      "image": null,
+      "course_slug": "computer-basic",
+      "insturctor": "satinder",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Morning - 1 Hour",
+      "description": "Morning batch for Computer Basic.",
+      "show_order": 0,
+      "is_new": false,
+      "is_active": true
+    },
+    {
+      "batch_key": "computer-basic|evening|jb",
+      "name": "Computer Basic - Evening",
+      "image": null,
+      "course_slug": "computer-basic",
+      "insturctor": "jb",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Evening - 1 Hour",
+      "description": "Evening batch for Computer Basic.",
+      "show_order": 1,
+      "is_new": false,
+      "is_active": true
+    },
+
+    {
+      "batch_key": "computer-advance|morning|sandeep",
+      "name": "Computer Advance - Morning",
+      "image": null,
+      "course_slug": "computer-advance",
+      "insturctor": "sandeep",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Morning - 1 Hour",
+      "description": "Morning batch for Computer Advance.",
+      "show_order": 0,
+      "is_new": false,
+      "is_active": true
+    },
+    {
+      "batch_key": "computer-advance|evening|satinder",
+      "name": "Computer Advance - Evening",
+      "image": null,
+      "course_slug": "computer-advance",
+      "insturctor": "satinder",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Evening - 1 Hour",
+      "description": "Evening batch for Computer Advance.",
+      "show_order": 1,
+      "is_new": false,
+      "is_active": true
+    },
+
+    {
+      "batch_key": "html|morning|jb",
+      "name": "HTML - Morning",
+      "image": null,
+      "course_slug": "html",
+      "insturctor": "jb",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Morning - 1 Hour",
+      "description": "Morning batch for HTML.",
+      "show_order": 0,
+      "is_new": true,
+      "is_active": true
+    },
+    {
+      "batch_key": "html|evening|sandeep",
+      "name": "HTML - Evening",
+      "image": null,
+      "course_slug": "html",
+      "insturctor": "sandeep",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Evening - 1 Hour",
+      "description": "Evening batch for HTML.",
+      "show_order": 1,
+      "is_new": true,
+      "is_active": true
+    },
+
+    {
+      "batch_key": "python|morning|sandeep",
+      "name": "Python - Morning",
+      "image": null,
+      "course_slug": "python",
+      "insturctor": "sandeep",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Morning - 1 Hour",
+      "description": "Morning batch for Python.",
+      "show_order": 0,
+      "is_new": true,
+      "is_active": true
+    },
+    {
+      "batch_key": "python|evening|jb",
+      "name": "Python - Evening",
+      "image": null,
+      "course_slug": "python",
+      "insturctor": "jb",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Evening - 1 Hour",
+      "description": "Evening batch for Python.",
+      "show_order": 1,
+      "is_new": true,
+      "is_active": true
+    },
+
+    {
+      "batch_key": "javascript|morning|satinder",
+      "name": "JavaScript - Morning",
+      "image": null,
+      "course_slug": "javascript",
+      "insturctor": "satinder",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Morning - 1 Hour",
+      "description": "Morning batch for JavaScript.",
+      "show_order": 0,
+      "is_new": true,
+      "is_active": true
+    },
+    {
+      "batch_key": "javascript|evening|sandeep",
+      "name": "JavaScript - Evening",
+      "image": null,
+      "course_slug": "javascript",
+      "insturctor": "sandeep",
+      "start_date": "2026-09-01",
+      "time_slot_name": "Evening - 1 Hour",
+      "description": "Evening batch for JavaScript.",
+      "show_order": 1,
+      "is_new": true,
+      "is_active": true
+    }
+  ]
+}

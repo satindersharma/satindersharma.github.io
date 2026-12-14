@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PageIntro } from "@/components/page-intro";
+import { PageIntro } from "@/components/me/page-intro";
 import { siteConfig } from "@/lib/portfolio";
 
 const profileIcons: Record<string, string> = {
@@ -9,7 +9,7 @@ const profileIcons: Record<string, string> = {
   Website: "www",
 };
 
-const shellClass = "grid gap-8";
+const shellClass = "grid gap-8  mx-auto w-[calc(100%_-_1.5rem)]";
 const cardClass =
   "rounded-[1.7rem] border border-[var(--line)] bg-[var(--surface)] p-[1.35rem] shadow-[var(--shadow)] backdrop-blur-[18px]";
 const eyebrowClass =
@@ -70,7 +70,7 @@ export default function ContactPage() {
             ))}
             <Link
               className="inline-flex w-fit items-center gap-3 hover:underline focus-visible:underline"
-              href="/projects"
+              href="/me/projects"
             >
               <span
                 className="inline-flex h-8 min-w-8 items-center justify-center rounded-full border border-[var(--line)] bg-[rgba(255,255,255,0.58)] px-[0.45rem] text-[0.82rem] font-bold leading-none text-[var(--accent-deep)]"

@@ -1,0 +1,75 @@
+{
+  "key": "slug",
+  "data": [
+    {
+      "slug": "computer-basic",
+      "name": "Computer Basic",
+      "image": "/courses/3.jpg",
+      "price": 999,
+      "discount_price": 799,
+      "duration": "30 Days",
+      "description": "Basics of computers, OS navigation, file management, and essential tools.",
+      "html_text": "<p>Course details for Computer Basic.</p>",
+      "syllabus": "Introduction to computers; hardware basics; operating system basics; file management; internet basics; troubleshooting fundamentals.",
+      "show_order": 0,
+      "is_new": false,
+      "is_active": true
+    },
+    {
+      "slug": "computer-advance",
+      "name": "Computer Advance",
+      "image": "/courses/2.jpg",
+      "price": 1499,
+      "discount_price": 1199,
+      "duration": "30 Days",
+      "description": "Advanced computer topics: performance, workflows, and troubleshooting.",
+      "html_text": "<p>Course details for Computer Advance.</p>",
+      "syllabus": "Advanced OS; system utilities; networking basics; backups; performance; security awareness; troubleshooting scenarios.",
+      "show_order": 1,
+      "is_new": false,
+      "is_active": true
+    },
+    {
+      "slug": "html",
+      "name": "HTML",
+      "image": "/courses/3.jpg",
+      "price": 1299,
+      "discount_price": 999,
+      "duration": "15 Days",
+      "description": "Learn HTML fundamentals and build real web pages.",
+      "html_text": "<p>Course details for HTML.</p>",
+      "syllabus": "HTML structure; forms; tables; semantic tags; accessibility basics; best practices; page layout basics.",
+      "show_order": 2,
+      "is_new": true,
+      "is_active": true
+    },
+    {
+      "slug": "python",
+      "name": "Python",
+      "image": "/courses/1.jpg",
+      "price": 1999,
+      "discount_price": 1599,
+      "duration": "30 Days",
+      "description": "Python programming basics to intermediate concepts with examples.",
+      "html_text": "<p>Course details for Python.</p>",
+      "syllabus": "Variables; data types; conditions; loops; functions; lists/dicts; file handling; basic OOP; small projects.",
+      "show_order": 3,
+      "is_new": true,
+      "is_active": true
+    },
+    {
+      "slug": "javascript",
+      "name": "JavaScript",
+      "image": "/courses/4.jpg",
+      "price": 1899,
+      "discount_price": 1499,
+      "duration": "30 Days",
+      "description": "JavaScript fundamentals and DOM interactions with exercises.",
+      "html_text": "<p>Course details for JavaScript.</p>",
+      "syllabus": "Syntax; operators; conditions; loops; arrays; functions; scope; events; DOM basics; fetch basics; mini projects.",
+      "show_order": 4,
+      "is_new": true,
+      "is_active": true
+    }
+  ]
+}

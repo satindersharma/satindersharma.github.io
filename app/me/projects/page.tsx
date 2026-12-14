@@ -1,10 +1,10 @@
-import { PageIntro } from "@/components/page-intro";
-import { ProjectCard } from "@/components/project-card";
+import { PageIntro } from "@/components/me/page-intro";
+import { ProjectCard } from "@/components/me/project-card";
 import { projects } from "@/lib/portfolio";
 
 export default function ProjectsPage() {
   return (
-    <div className="grid gap-8">
+    <div className="grid gap-8 mx-auto w-[calc(100%_-_1.5rem)]">
       <PageIntro
         eyebrow="Projects"
         title="Selected projects presented like case studies, not a link dump."
